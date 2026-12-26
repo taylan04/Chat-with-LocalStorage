@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/", "destination": "/tela-inicial/index.html", "permanent": false }
+  ]
+}
